@@ -218,23 +218,19 @@
           },
           {
             "url": "https://www.pepsico.com/newsroom/stories/2026/pepsi-wins-on-taste-in-super-bowl-lx-ad",
-            "label": "Kampanija"
+            "label": "„Pepsi“ kampanija"
           },
           {
             "url": "https://news.bk.com/blog-posts/burger-king-continues-turning-guest-feedback-into-action-with-the-your-way-champion-and-whopper-guarantee",
-            "label": "Kampanija"
+            "label": "„Burger King“ kampanija"
           },
           {
             "url": "https://www.adsoftheworld.com/campaigns/a-wake-up-call",
-            "label": "Kampanija"
+            "label": "IKEA kampanija"
           },
           {
             "url": "https://theordinary.com/en-us/campaign/blooddrive.html",
-            "label": "Kampanija"
-          },
-          {
-            "url": "https://www.youtube.com/watch?v=Xhx4Xb6ytVo",
-            "label": "„Huggies“ - „Expensive Sh*t“"
+            "label": "„The Ordinary“ kampanija"
           },
           {
             "url": "https://www.youtube.com/watch?v=poIaJFQhP0g",
@@ -252,7 +248,7 @@
         "factCheck": "verified",
         "image": {
           "url": "https://bakewire.com/issue-assets/nr-10/ordinary.webp",
-          "source": "https://www.youtube.com/watch?v=Xhx4Xb6ytVo",
+          "source": "https://theordinary.com/en-us/campaign/blooddrive.html",
           "alt": "„The Ordinary“ kraujo donorystės kampanijos vizualas",
           "credit": "„The Ordinary“ kampanija",
           "rights": "cleared"
