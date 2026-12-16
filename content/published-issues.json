@@ -1,1 +1,422 @@
-[]
+[
+  {
+    "number": 10,
+    "date": "2026-12-16",
+    "title": "Europa, turime problemą. Ir ji jau nebe kiniškų automobilių kaina.",
+    "intro": "Ką daryti, kai automobilį iš Kinijos giria žmonės, kurių nuomone apie automobilius pasitiki visa Europa? Ką tik atsidaręs Zeekr salonas Vilniuje, naujas GPT modelis, reklamos, kurias verta išardyti, ir kalėdinė dvikova tarp AI ir rankų darbo. Šią savaitę yra apie ką pagalvoti.",
+    "description": "Gruodžio 7-13 d. naujienos: „Li Auto“, „Zeekr“ Vilniuje, GPT 6.3 Astra, „Google“, „Brolis“, penkios reklamos, Kalėdos ir AI pažanga.",
+    "status": "approved",
+    "approvedBy": "Vaidotas Kviklys",
+    "approvedOn": "2026-12-16",
+    "cover": {
+      "url": "https://bakewire.com/issue-assets/nr-10/cover.webp",
+      "source": "https://www.linkedin.com/pulse/europa-turime-problem%C4%85-ir-ji-jau-nebe-kini%C5%A1k%C5%B3-kaina-vaidotas-kviklys-vedaf/",
+      "alt": "BAKEWIRE 10 numerio viršelis",
+      "credit": "BAKEWIRE viršelis (redakcinė iliustracija)",
+      "rights": "cleared"
+    },
+    "stories": [
+      {
+        "slug": "li-auto-l9-europa",
+        "title": "Ar dar ilgai norėsime vokiško automobilio?",
+        "summary": "Kinijos automobilių gamintojai ima keisti Europos ekspertų nuomonę. Kiek ilgai išliks europietiško prekės ženklo pranašumas?",
+        "category": "Technologijos",
+        "bonus": false,
+        "paragraphs": [
+          "Chrisas Harrisas, buvęs „Top Gear“ vedėjas, išbandė Li Auto L9. Jam įspūdį padarė patogumas, technologijos ir galimybė įveikti apie 1 200 km be papildomo degalų pylimo ar įkrovimo. Automobilis naudoja elektrinę pavarą ir benzininį generatorių. Jo vertinimu, kai kuriose srityse Kinijos gamintojai jau maždaug penkeriais metais lenkia europiečius.",
+          "„Autogefühl“ apžvalga - dar vienas įdomus signalas. Vokiečių automobilių apžvalgininkas su Li Auto L8 važiuoja pro „Ford“ gamyklą Kelne. „Carwow“ taip pat jau nagrinėjo Li Auto pasiūlymą. Blemba, jeigu automobilį iš Kinijos giria žmonės, kurių auditorija ilgus metus vertino vokišką inžineriją, tai nebe vien kainos istorija."
+        ],
+        "take": "Europos gamintojų didžiausias turtas - per dešimtmečius sukauptas pasitikėjimas. Bet kai alternatyvą pradeda rekomenduoti tie patys nepriklausomi ekspertai, kurie tą pasitikėjimą padėjo kurti, jo vertė gali pradėti mažėti. Tai dar ne Europos automobilių pramonės pabaiga. Aptarnavimo tinklas, likutinė vertė ir ilgalaikis patikimumas lieka svarbūs. Klausimas, kiek laiko jie kompensuos produkto patirties skirtumą.",
+        "sources": [
+          {
+            "url": "https://www.youtube.com/watch?v=USI-Pi71sOE",
+            "label": "Žiūrėti Li Auto apžvalgą"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=PJS8DgKAPYQ",
+            "label": "Autogefühl"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=iM5VAYmxoUA",
+            "label": "Carwow"
+          },
+          {
+            "url": "https://www.liauto.com/news/10.html",
+            "label": "Li Auto"
+          },
+          {
+            "url": "https://carnewschina.com/2026/12/11/chinese-automakers-are-roughly-five-years-ahead-of-europe-says-former-top-gear-host-chris-harris/",
+            "label": "CarNewsChina"
+          }
+        ],
+        "factCheck": "verified",
+        "video": {
+          "platform": "youtube",
+          "id": "USI-Pi71sOE",
+          "url": "https://www.youtube.com/watch?v=USI-Pi71sOE",
+          "title": "Chrisas Harrisas išbando „Li Auto“",
+          "rights": "official-embed"
+        },
+        "extraVideos": [
+          {
+            "platform": "youtube",
+            "id": "PJS8DgKAPYQ",
+            "url": "https://www.youtube.com/watch?v=PJS8DgKAPYQ",
+            "title": "„Autogefühl“ apžvalga",
+            "rights": "official-embed"
+          },
+          {
+            "platform": "youtube",
+            "id": "iM5VAYmxoUA",
+            "url": "https://www.youtube.com/watch?v=iM5VAYmxoUA",
+            "title": "„Carwow“ apžvalga",
+            "rights": "official-embed"
+          }
+        ]
+      },
+      {
+        "slug": "zeekr-vilniuje",
+        "title": "Vilnius. Zeekr jau čia.",
+        "summary": "Vilniuje atidaromas pirmasis „Zeekr“ salonas Baltijos šalyse. Distribucija ir aptarnavimas mažina naujo prekės ženklo riziką.",
+        "category": "Verslas",
+        "bonus": false,
+        "paragraphs": [
+          "Gruodžio 10 d. Vilniuje atidarytas pirmasis Zeekr salonas Baltijos šalyse. Pristatytas ir prabangus flagmanas 9X. Paskelbta apie partnerystę su Jonu Nainiu (Jovani), o vietinę distribuciją bei aptarnavimą užtikrina „Zentra Motors Group“, priklausanti „Sostenos“ įmonių grupei.",
+          "Smart move buvo čia: ne vien parodyti automobilį. Vietinis salonas, galimybė atsisėsti į automobilį ir žinia, kas jį aptarnaus, sprendžia visai kitą problemą - nežinomo prekės ženklo keliamą riziką."
+        ],
+        "take": "Kai į rinką ateina naujas produktas, pirmoji užduotis nebūtinai yra įtikinti, kad jis geresnis. Kartais daug svarbiau pašalinti priežastis, dėl kurių klientas bijo jį pasirinkti.",
+        "sources": [
+          {
+            "url": "https://www.lrytas.lt/auto/rinka/2026/12/11/news/vilniuje-pirmasis-zeekr-salonas-baltijos-salyse-ir-prabangiojo-flagmano-premjera-45314630",
+            "label": "Pristatymo reportažas ir nuotraukos"
+          },
+          {
+            "url": "https://www.facebook.com/zeekr.lietuva/videos/1811017476839404/",
+            "label": "„Zeekr Lietuva“ pristatymo vaizdo įrašas"
+          }
+        ],
+        "factCheck": "verified",
+        "image": {
+          "url": "https://bakewire.com/issue-assets/nr-10/zeekr.webp",
+          "source": "https://www.lrytas.lt/auto/rinka/2026/12/11/news/vilniuje-pirmasis-zeekr-salonas-baltijos-salyse-ir-prabangiojo-flagmano-premjera-45314630",
+          "alt": "„Zeekr 9X“ pristatymas Vilniuje",
+          "credit": "BAKEWIRE pateikta pristatymo nuotrauka",
+          "rights": "cleared"
+        }
+      },
+      {
+        "slug": "gpt-63-astra",
+        "title": "GPT 6.3 Astra. AI iš pokalbių lango keliasi į procesus.",
+        "summary": "Naujas GPT modelis kelia klausimą, kaip AI integruoti į darbo procesus.",
+        "category": "AI",
+        "bonus": false,
+        "paragraphs": [
+          "Gruodžio 11 d. „OpenAI“ pristatė GPT 6.3 Astra. Modelis geba dirbti su garso ir vaizdo įvestimi; API beta versijoje užduotys gali būti tęsiamos iki 24 valandų. Skelbiami didesni naudojimo limitai ir apie 25 % spartesnė API veikla.",
+          "Jei tavo AI strategija vis dar yra „darbuotojai gali naudotis ChatGPT“, verta persvarstyti, ką apskritai matuoji. Kuo ilgiau modelis gali savarankiškai dirbti, tuo labiau jo vertė priklauso nuo to, kaip gerai apibrėžta užduotis, suteikta prieiga ir patikrinamas rezultatas."
+        ],
+        "take": "Pradėk nuo vieno pasikartojančio proceso. Išskaidyk jį į duomenų surinkimą, sprendimą ir kokybės patikrą. Automatizuok pirmus du, o žmogui palik paskutinį. Tik tada pamatuosi ne sugeneruotų tekstų skaičių, o sutaupytą laiką ir klaidų kainą.",
+        "sources": [
+          {
+            "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+            "label": "OpenAI pristatymas"
+          }
+        ],
+        "factCheck": "verified",
+        "image": {
+          "url": "https://bakewire.com/issue-assets/nr-10/astra.webp",
+          "source": "https://openai.com/index/introducing-gpt-6-3-astra/",
+          "alt": "GPT 6.3 Astra pristatymo demonstracija",
+          "credit": "„OpenAI“ pristatymo kadras",
+          "rights": "cleared"
+        },
+        "video": {
+          "platform": "youtube",
+          "id": "DqJv5m-Tr6s",
+          "url": "https://www.youtube.com/watch?v=DqJv5m-Tr6s",
+          "title": "„OpenAI“ pristatymas",
+          "rights": "official-embed"
+        }
+      },
+      {
+        "slug": "google-youtube-ucp",
+        "title": "Google nori, kad pirktum ten, kur žiūri.",
+        "summary": "„Google“ plečia pirkimo funkcijas į „YouTube“ ir AI paieškos analitiką.",
+        "category": "Technologijos",
+        "bonus": false,
+        "paragraphs": [
+          "Gruodžio 10 d. „Google“ paskelbė apie UCP pirkimo funkcijų plėtrą į „YouTube“ JAV. Dieną anksčiau - apie „Search Console“ API duomenis, susijusius su AI paieškos platformomis.",
+          "Turinio platforma tampa parduotuve. Paieškos platforma tampa atsakymų mašina. O tavo svetainė? Ji vis dar svarbi, tačiau vartotojo kelias iki pirkimo darosi mažiau priklausomas nuo apsilankymo joje."
+        ],
+        "take": "Jeigu marketingo rezultatus vertini tik pagal paspaudimus į svetainę, dalis auditorijos vertės gali likti nematoma. Pradėk atskirai sekti produkto atradimą, pirkimo ketinimą ir pardavimą - nepriklausomai nuo kanalo.",
+        "sources": [
+          {
+            "url": "https://blog.google/products-and-platforms/products/shopping/ucp-checkout-expansion/",
+            "label": "Google - pirkimo funkcijos"
+          },
+          {
+            "url": "https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms",
+            "label": "Search Console"
+          }
+        ],
+        "factCheck": "verified",
+        "image": {
+          "url": "https://bakewire.com/issue-assets/nr-10/google.webp",
+          "source": "https://blog.google/products-and-platforms/products/shopping/ucp-checkout-expansion/",
+          "alt": "„Google“ apsipirkimo funkcijų demonstracija",
+          "credit": "„Google“ pristatymo iliustracija",
+          "rights": "cleared"
+        }
+      },
+      {
+        "slug": "brolis-semiconductors-pletra",
+        "title": "Brolis Semiconductors. Kai lietuviška kilmė tampa verslo argumentu.",
+        "summary": "Lietuvos technologijų gamintojas planuoja plėtrą. Geografinis artumas gali tapti B2B vertės argumentu.",
+        "category": "Verslas",
+        "bonus": false,
+        "paragraphs": [
+          "„Brolis Semiconductors“ Vilniuje planuoja daugiau kaip 8 700 kv. m gamyklos kompleksą ir svarsto plėtrą Skandinavijoje. 2026 m. įmonė tikisi daugiau nei 80 mln. eurų pajamų, o 2027 m. planuoja jas padidinti 30 %.",
+          "Pramonės klientui tiekėjo geografinis artumas gali reikšti mažesnę tiekimo riziką. Kai perki strategiškai svarbią technologiją, vienetas, kainuojantis brangiau, kartais yra pigesnis už neįvykdytą užsakymą."
+        ],
+        "take": "Jei parduodi B2B, neapsiribok produkto specifikacija. Išsiaiškink, kiek klientui kainuotų tiekimo sutrikimas. Kartais būtent ši suma yra tavo tikrasis vertės pasiūlymas.",
+        "sources": [
+          {
+            "url": "https://www.lrt.lt/naujienos/lietuvoje/2/3141021/brolis-semiconductors-statys-nauja-gamykla-plesis-skandinavijoje",
+            "label": "LRT"
+          },
+          {
+            "url": "https://www.vz.lt/pramone/2026/12/10/suoliais-auganti-brolis-semiconductors-vilniuje-statys-nauja-kompleksa-zvalgosi-i-gamybos-pletra-skandinavijoje-594000",
+            "label": "„Verslo žinios“"
+          }
+        ],
+        "factCheck": "verified",
+        "image": {
+          "url": "https://bakewire.com/issue-assets/nr-10/brolis.webp",
+          "source": "https://www.lrt.lt/naujienos/lietuvoje/2/3141021/brolis-semiconductors-statys-nauja-gamykla-plesis-skandinavijoje",
+          "alt": "„Brolis Semiconductors“ komanda",
+          "credit": "BAKEWIRE pateikta „Brolis“ nuotrauka",
+          "rights": "cleared"
+        }
+      },
+      {
+        "slug": "penkios-2026-reklamos-nr10",
+        "title": "Penki 2026 m. reklamos pavyzdžiai, kuriuos verta išardyti.",
+        "summary": "Penki reklamos pavyzdžiai ir jų strateginė logika - nuo „Huggies“ iki „The Ordinary“.",
+        "category": "Marketingas",
+        "bonus": false,
+        "paragraphs": [
+          "Huggies - „Expensive Sh*t“. Reklama pasitelkė tikrus kūdikius ir sauskelnių kategorijos realybę. Kai produktas sprendžia kasdienę, ne itin estetišką problemą, sterilus reklamos pasaulis nebūtinai padeda.",
+          "Pepsi - poliarinė meška. Skonio palyginimui panaudota konkurento kategorijai būdinga kultūrinė simbolika. Gera provokacija taupo paaiškinimą: auditorija iškart supranta, kas vyksta.",
+          "Burger King - „Whopper Guarantee“. Pažadas klientui perkeliamas iš reklamos į operacijas. Jeigu produkto kokybė netenkina, prekės ženklas turi konkretų mechanizmą tai ištaisyti.",
+          "IKEA - „A Wake Up Call“. Portugalijos IKEA salone kas 16 minučių skambėjo telefonai: tokiu dažniu šalyje vidutiniškai registruojami smurto artimoje aplinkoje pranešimai. Prekės ženklas kartu priminė apie savo pagalbos nukreipimo liniją. Namų saugumas čia tampa ne interjero, o realios socialinės problemos klausimu.",
+          "The Ordinary - kraujo donorystė. Prekės ženklas pasirinko veiksmą, susijusį su realiu poreikiu, užuot apsiribojęs gražiu socialinės atsakomybės pareiškimu."
+        ],
+        "take": "Ne viskas auksas, kas auksu žiba. Šie penki pavyzdžiai įdomūs dėl strateginės logikos, bet kūrybinė sėkmė savaime dar nėra įrodymas, kad kampanija padidino pelną.",
+        "sources": [
+          {
+            "url": "https://www.youtube.com/watch?v=Xhx4Xb6ytVo",
+            "label": "Žiūrėti reklamą"
+          },
+          {
+            "url": "https://www.pepsico.com/newsroom/stories/2026/pepsi-wins-on-taste-in-super-bowl-lx-ad",
+            "label": "Kampanija"
+          },
+          {
+            "url": "https://news.bk.com/blog-posts/burger-king-continues-turning-guest-feedback-into-action-with-the-your-way-champion-and-whopper-guarantee",
+            "label": "Kampanija"
+          },
+          {
+            "url": "https://www.adsoftheworld.com/campaigns/a-wake-up-call",
+            "label": "Kampanija"
+          },
+          {
+            "url": "https://theordinary.com/en-us/campaign/blooddrive.html",
+            "label": "Kampanija"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=Xhx4Xb6ytVo",
+            "label": "„Huggies“ - „Expensive Sh*t“"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=poIaJFQhP0g",
+            "label": "„Pepsi“"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=ATRNWhg1jhY",
+            "label": "„Burger King“ - „Whopper Guarantee“"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=44p3pfwK3Vk",
+            "label": "IKEA - „A Wake Up Call“"
+          }
+        ],
+        "factCheck": "verified",
+        "image": {
+          "url": "https://bakewire.com/issue-assets/nr-10/ordinary.webp",
+          "source": "https://www.youtube.com/watch?v=Xhx4Xb6ytVo",
+          "alt": "„The Ordinary“ kraujo donorystės kampanijos vizualas",
+          "credit": "„The Ordinary“ kampanija",
+          "rights": "cleared"
+        },
+        "inlineVideos": [
+          {
+            "after": 0,
+            "video": {
+              "platform": "youtube",
+              "id": "Xhx4Xb6ytVo",
+              "url": "https://www.youtube.com/watch?v=Xhx4Xb6ytVo",
+              "title": "„Huggies“ - „Expensive Sh*t“",
+              "rights": "official-embed"
+            }
+          },
+          {
+            "after": 1,
+            "video": {
+              "platform": "youtube",
+              "id": "poIaJFQhP0g",
+              "url": "https://www.youtube.com/watch?v=poIaJFQhP0g",
+              "title": "„Pepsi“",
+              "rights": "official-embed"
+            }
+          },
+          {
+            "after": 2,
+            "video": {
+              "platform": "youtube",
+              "id": "ATRNWhg1jhY",
+              "url": "https://www.youtube.com/watch?v=ATRNWhg1jhY",
+              "title": "„Burger King“ - „Whopper Guarantee“",
+              "rights": "official-embed"
+            }
+          },
+          {
+            "after": 3,
+            "video": {
+              "platform": "youtube",
+              "id": "44p3pfwK3Vk",
+              "url": "https://www.youtube.com/watch?v=44p3pfwK3Vk",
+              "title": "IKEA - „A Wake Up Call“",
+              "rights": "official-embed"
+            }
+          }
+        ],
+        "inlineImageAfter": 4
+      },
+      {
+        "slug": "kaledines-reklamos-ai-2026",
+        "title": "Kalėdinės reklamos. Ar AI jau laimėjo?",
+        "summary": "AI ir rankų darbo reklamos varžosi dėl emocinio atsako.",
+        "category": "Marketingas",
+        "bonus": false,
+        "paragraphs": [
+          "„System1“ Jungtinės Karalystės 2026 m. kalėdinių reklamų vertinime pirmavo AI kurta „Coca-Cola“ reklama. Penkios geriausios kampanijos pasiekė vienodą 5,9 žvaigždutės emocinio atsako įvertį, o pozicijas skyrė „Spike“ rodiklis.",
+          "Greta technologijos - Intermarché vilkas, rankomis animuota „Prada“ ir „Barbour“ bendradarbiavimas su „Aardman“. Trys labai skirtingi kūrybos būdai."
+        ],
+        "take": "Auditorija neturi pareigos vertinti, kiek pastangų įdėjai į reklamos gamybą. Jai rūpi, ką reklama leidžia pajusti. Tačiau vienas emocinio atsako reitingas dar neatsako, kuris gamybos metodas geresnis verslui. Tam reikia vertinti išlaidas, prekės ženklo atpažįstamumą ir komercinį rezultatą.",
+        "sources": [
+          {
+            "url": "https://www.youtube.com/watch?v=Mm8IyhCiK8A",
+            "label": "Intermarché"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=X3IGnVd0hss",
+            "label": "Prada"
+          },
+          {
+            "url": "https://www.aardman.com/latest-news/2026/november/warm-wishes-from-barbour-and-aardman-for-2026",
+            "label": "Barbour"
+          },
+          {
+            "url": "https://system1group.com/blog/ai-overtakes-handmade-in-the-2026-uk-christmas-ad-charts",
+            "label": "System1 tyrimas"
+          }
+        ],
+        "factCheck": "verified",
+        "video": {
+          "platform": "youtube",
+          "id": "Mm8IyhCiK8A",
+          "url": "https://www.youtube.com/watch?v=Mm8IyhCiK8A",
+          "title": "„Intermarché“ kalėdinė reklama",
+          "rights": "official-embed"
+        },
+        "extraVideos": [
+          {
+            "platform": "youtube",
+            "id": "X3IGnVd0hss",
+            "url": "https://www.youtube.com/watch?v=X3IGnVd0hss",
+            "title": "„Prada“ kalėdinė reklama",
+            "rights": "official-embed"
+          }
+        ]
+      },
+      {
+        "slug": "ai-recursive-self-improvement",
+        "title": "BONUS · Kas nutiks, kai AI pats pradės kurti geresnį AI?",
+        "summary": "Kas liktų iš tavo konkurencinio pranašumo, jeigu intelektas ir analizė smarkiai atpigtų?",
+        "category": "AI",
+        "bonus": true,
+        "paragraphs": [
+          "Įsivaizduok, kad šiandien pasamdai 100 programuotojų. Rytoj jie sukuria technologiją, leidžiančią atlikti 200 programuotojų darbą. Poryt - 400. Ir visą tą papildomą pajėgumą investuoji į dar geresnės technologijos kūrimą.",
+          "Maždaug tokią dinamiką gruodžio 10 d. paskelbtame tyrime nagrinėja šeši ekonomistai, tarp kurių - Stanfordo profesorius Charlesas I. Jonesas.",
+          "Reiškinys vadinamas Recursive Self-Improvement (RSI).",
+          "AI tampa vis pajėgesnis, todėl gali atlikti vis didesnę dalį darbo kuriant kitą AI generaciją. Ši generacija savo ruožtu padeda sukurti dar pajėgesnę.",
+          "Ir taip toliau.",
+          "Anthropic tyrimo grafikas. 219 galimų AI pažangos scenarijų.",
+          "Tyrėjai modeliavo 219 skirtingų technologinės pažangos scenarijų.",
+          "• 69 % iš 216 pagrindinių scenarijų AI pajėgumas iki 2028 m. pabaigos viršija 300 AECI indekso punktų. Dabar - apie 186.",
+          "• Jeigu skaičiavimo resursų reikšmė AI tyrimuose didės, šią ribą pasiekia 94 % tos grupės scenarijų.",
+          "• Autorių subjektyviu vertinimu, jeigu AI pažanga nebus papildomai pristabdyta, tikimybė, kad iki 2028 m. pabaigos AI pranoks geriausius žmonijos ekspertus daugumoje intelektinių užduočių, yra didesnė nei 50 %.",
+          "Svarbu: 69 % scenarijų nėra 69 % tikimybė, kad tai įvyks. Modelis jautrus prielaidoms, o jį parengė tyrėjai, susiję su viena iš pirmaujančių AI kompanijų.",
+          "Bet numoti ranka į šį scenarijų būtų kvaila.",
+          "Įprastai versle už žinias mokame nemažus pinigus. Samdome konsultantus, analitikus, programuotojus, strategus. Jų kompetencijai įgyti prireikė metų.",
+          "Kas nutiks, jeigu nemažą dalį šių kompetencijų už keliasdešimt eurų per mėnesį galės gauti ir tavo konkurentas?",
+          "Programinė įranga gali pigti. Individualių sprendimų kūrimas - taip pat. Verslai, kurių konkurencinis pranašumas paremtas sunkiai prieinamomis žiniomis, gali prarasti dalį savo kainodaros galios.",
+          "Paradoksalu, bet tuo pat metu gali augti visai kitų dalykų vertė:",
+          "• Energijos ir skaičiavimo infrastruktūros.",
+          "• Patikimų, viešai neprieinamų duomenų.",
+          "• Stiprių distribucijos kanalų.",
+          "• Klientų pasitikėjimo ir reputacijos.",
+          "• Gebėjimo įgyvendinti sprendimus fiziniame pasaulyje.",
+          "AI gali suprojektuoti gamyklą. Bet ją vis tiek reikės pastatyti.",
+          "Įdomiausia tai, kad akcijų rinkoms nereikia sulaukti AGI. Užtenka, kad investuotojai patikėtų jo artumu.",
+          "Galėtume išvysti kapitalo persiskirstymą iš įmonių, kurių produktus AI palengvintų atkartoti, į verslus, kontroliuojančius ribotus resursus, infrastruktūrą ar klientų prieigą.",
+          "Tačiau yra ir kita medalio pusė. Net jeigu AI padvigubintų įmonės produktyvumą, konkurencija gali priversti ją sumažinti kainas. Naudą gautų klientai, o ne akcininkai.",
+          "Technologinis laimėtojas nebūtinai bus finansinis laimėtojas."
+        ],
+        "take": "Jeigu šiandien kurčiau verslą, sau užduočiau vieną nepatogų klausimą:\n\nKas liktų iš mano konkurencinio pranašumo, jeigu konkurentui intelektas, programavimas ir analizė kainuotų beveik nulį?\n\nJeigu atsakymas - firminis stilius, graži svetainė ir dešimties metų patirtis, blemba, verta rimtai susimąstyti.\n\nInvestuok į tai, ką sunku nukopijuoti, net turint geriausią pasaulio AI.\n\nO jeigu tyrėjai klysta ir pažanga bus gerokai lėtesnė? Pasitikėjimas, stiprūs klientų santykiai, distribucija ir išskirtiniai duomenys vis tiek bus geri verslo aktyvai.",
+        "sources": [
+          {
+            "url": "https://www.anthropic.com/research/working-papers/2026-04",
+            "label": "„Anthropic“ tyrimas"
+          },
+          {
+            "url": "https://www.anthropic.com/research/acceleration-in-ai-capabilities",
+            "label": "Tyrimo apžvalga"
+          }
+        ],
+        "factCheck": "verified",
+        "subheads": [
+          {
+            "before": 5,
+            "title": "Kodėl šįkart verta suklusti?"
+          },
+          {
+            "before": 12,
+            "title": "Jeigu intelektas atpigs, kas pabrangs?"
+          },
+          {
+            "before": 22,
+            "title": "O kaip reaguotų finansų rinkos?"
+          }
+        ],
+        "image": {
+          "url": "https://bakewire.com/issue-assets/nr-10/bonus.webp",
+          "source": "https://www.anthropic.com/research/acceleration-in-ai-capabilities",
+          "alt": "„Anthropic“ tyrimo grafikas: galimi AI pažangos scenarijai",
+          "credit": "„Anthropic“ tyrimo grafikas",
+          "rights": "cleared"
+        },
+        "inlineImageAfter": 4
+      }
+    ]
+  }
+]

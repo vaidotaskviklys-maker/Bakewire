@@ -23,8 +23,13 @@ export function validateIssues(data, {slugs=[],dates=[],numbers=[]}={}) {
       requireThat(Array.isArray(p.sources)&&p.sources.length&&p.sources.every(s=>https(s.url)&&nonempty(s.label)), 'missing verified sources: '+p.slug);
       requireThat(p.factCheck==='verified', 'fact check missing: '+p.slug);
       if(p.image)requireThat(https(p.image.url)&&https(p.image.source)&&nonempty(p.image.alt)&&nonempty(p.image.credit)&&p.image.rights==='cleared', 'image rights or caption unresolved: '+p.slug);
-      if(p.video)requireThat(['youtube','vimeo'].includes(p.video.platform)&&((p.video.platform==='youtube'&&/^[a-zA-Z0-9_-]{11}$/.test(p.video.id))||(p.video.platform==='vimeo'&&/^\d+$/.test(p.video.id)))&&https(p.video.url)&&nonempty(p.video.title)&&p.video.rights==='official-embed', 'invalid video: '+p.slug);
-      requireThat(p.image || p.video || nonempty(p.visualException), 'visual or documented exception required: '+p.slug);
+      const checkVideo=v=>requireThat(['youtube','vimeo'].includes(v.platform)&&((v.platform==='youtube'&&/^[a-zA-Z0-9_-]{11}$/.test(v.id))||(v.platform==='vimeo'&&/^\d+$/.test(v.id)))&&https(v.url)&&nonempty(v.title)&&v.rights==='official-embed', 'invalid video: '+p.slug);
+      if(p.video)checkVideo(p.video);
+      if(p.extraVideos!==undefined){requireThat(Array.isArray(p.extraVideos),'invalid extraVideos: '+p.slug);p.extraVideos.forEach(checkVideo);}
+      if(p.inlineVideos!==undefined){requireThat(Array.isArray(p.inlineVideos),'invalid inlineVideos: '+p.slug);for(const m of p.inlineVideos){requireThat(Number.isInteger(m.after)&&m.after>=0&&m.after<p.paragraphs.length&&m.video,'invalid inline video position: '+p.slug);checkVideo(m.video);}}
+      if(p.subheads!==undefined){requireThat(Array.isArray(p.subheads),'invalid subheads: '+p.slug);for(const h of p.subheads)requireThat(Number.isInteger(h.before)&&h.before>=0&&h.before<p.paragraphs.length&&nonempty(h.title),'invalid subheading: '+p.slug);}
+      if(p.inlineImageAfter!==undefined)requireThat(p.image&&Number.isInteger(p.inlineImageAfter)&&p.inlineImageAfter>=0&&p.inlineImageAfter<p.paragraphs.length,'invalid inline image position: '+p.slug);
+      requireThat(p.image || p.video || p.extraVideos?.length || p.inlineVideos?.length || nonempty(p.visualException), 'visual or documented exception required: '+p.slug);
     }
   }
   return [...data].sort((a,b)=>b.date.localeCompare(a.date)||b.number-a.number);
@@ -32,3 +37,4 @@ export function validateIssues(data, {slugs=[],dates=[],numbers=[]}={}) {
 export function loadPublishedIssues(existing, filename='content/published-issues.json'){
   return validateIssues(fs.existsSync(filename)?JSON.parse(fs.readFileSync(filename,'utf8')):[],existing);
 }
+
