@@ -29,7 +29,10 @@ export function validateIssues(data, {slugs=[],dates=[],numbers=[]}={}) {
       if(p.inlineVideos!==undefined){requireThat(Array.isArray(p.inlineVideos),'invalid inlineVideos: '+p.slug);for(const m of p.inlineVideos){requireThat(Number.isInteger(m.after)&&m.after>=0&&m.after<p.paragraphs.length&&m.video,'invalid inline video position: '+p.slug);checkVideo(m.video);}}
       if(p.subheads!==undefined){requireThat(Array.isArray(p.subheads),'invalid subheads: '+p.slug);for(const h of p.subheads)requireThat(Number.isInteger(h.before)&&h.before>=0&&h.before<p.paragraphs.length&&nonempty(h.title),'invalid subheading: '+p.slug);}
       if(p.inlineImageAfter!==undefined)requireThat(p.image&&Number.isInteger(p.inlineImageAfter)&&p.inlineImageAfter>=0&&p.inlineImageAfter<p.paragraphs.length,'invalid inline image position: '+p.slug);
-      requireThat(p.image || p.video || p.extraVideos?.length || p.inlineVideos?.length || nonempty(p.visualException), 'visual or documented exception required: '+p.slug);
+      if(p.mediaGallery!==undefined){requireThat(Array.isArray(p.mediaGallery)&&p.mediaGallery.length>0,'invalid gallery: '+p.slug);for(const m of p.mediaGallery)requireThat(https(m.url)&&https(m.source)&&nonempty(m.alt)&&nonempty(m.credit)&&['cleared','source-attributed'].includes(m.rights),'gallery source/credit missing: '+p.slug);}
+      if(p.galleryAfter!==undefined)requireThat(p.mediaGallery?.length&&Number.isInteger(p.galleryAfter)&&p.galleryAfter>=0&&p.galleryAfter<p.paragraphs.length,'invalid gallery position: '+p.slug);
+      if(p.socialEmbeds!==undefined){requireThat(Array.isArray(p.socialEmbeds),'invalid social embeds: '+p.slug);for(const m of p.socialEmbeds)requireThat(m.platform==='instagram'&&/^[a-zA-Z0-9_-]+$/.test(m.id)&&m.url==='https://www.instagram.com/p/'+m.id+'/'&&nonempty(m.title)&&Number.isInteger(m.after)&&m.after>=0&&m.after<p.paragraphs.length,'invalid social embed: '+p.slug);}
+      requireThat(p.image || p.mediaGallery?.length || p.socialEmbeds?.length || p.video || p.extraVideos?.length || p.inlineVideos?.length || nonempty(p.visualException), 'visual or documented exception required: '+p.slug);
     }
   }
   return [...data].sort((a,b)=>b.date.localeCompare(a.date)||b.number-a.number);
