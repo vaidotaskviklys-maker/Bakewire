@@ -62,6 +62,15 @@
             "title": "PapiEats – realaus KFC × Dune meniu apžvalga",
             "rights": "official-embed"
           }
+        ],
+        "mediaGallery": [
+          {
+            "url": "https://cdn.sanity.io/images/kbqq3e0r/production/6186955257312917ec3ab27c6a6ac2dc8627020d-14204x10652.jpg?q=100&w=3840",
+            "source": "https://global.kfc.com/press-releases/kfc-brings-the-doom-new-marvel-inspired-menu-lands-ahead-of-marvel-studios-avengers-doomsday",
+            "alt": "KFC ir Marvel „Doomsday“ kampanijos meniu",
+            "credit": "Oficialus KFC kampanijos vaizdas. KFC / Marvel.",
+            "rights": "source-attributed"
+          }
         ]
       },
       {
@@ -97,7 +106,30 @@
           "url": "https://www.youtube.com/watch?v=pLse9VCTwC0",
           "title": "Miami HEAT – A Night In Vice City",
           "rights": "official-embed"
-        }
+        },
+        "mediaGallery": [
+          {
+            "url": "https://static.nike.com/a/images/w_320%2Cq_auto%2Cf_auto/d71e45c5-cc4c-48c1-bdb3-2b3d8c791b6a/nike-cactus-jack-x-gta-vi-apparel-collection.jpg",
+            "source": "https://www.nike.com/launch/t/cj-gta-apparel-collection-thread-static-na",
+            "alt": "Nike Cactus Jack × GTA VI drabužių kolekcija, 1 vaizdas",
+            "credit": "Oficiali „Nike SNKRS“ kolekcijos fotografija. Nike.",
+            "rights": "source-attributed"
+          },
+          {
+            "url": "https://static.nike.com/a/images/w_320%2Cq_auto%2Cf_auto/82f29877-993e-4aff-9e01-d602a185f50e/nike-cactus-jack-x-gta-vi-apparel-collection.jpg",
+            "source": "https://www.nike.com/launch/t/cj-gta-apparel-collection-thread-static-na",
+            "alt": "Nike Cactus Jack × GTA VI drabužių kolekcija, 2 vaizdas",
+            "credit": "Oficiali „Nike SNKRS“ kolekcijos fotografija. Nike.",
+            "rights": "source-attributed"
+          },
+          {
+            "url": "https://static.nike.com/a/images/w_320%2Cq_auto%2Cf_auto/1ccf04f2-e86e-4176-be70-08cb155ad78e/nike-cactus-jack-x-gta-vi-apparel-collection.jpg",
+            "source": "https://www.nike.com/launch/t/cj-gta-apparel-collection-thread-static-na",
+            "alt": "Nike Cactus Jack × GTA VI drabužių kolekcija, 3 vaizdas",
+            "credit": "Oficiali „Nike SNKRS“ kolekcijos fotografija. Nike.",
+            "rights": "source-attributed"
+          }
+        ]
       },
       {
         "slug": "skydive-ai-desktop",
@@ -160,7 +192,16 @@
           "url": "https://www.youtube.com/watch?v=6Tq4VVhGiP8",
           "title": "Netflix – Find The Holiday Thing You Didn’t Know Was A Holiday Thing",
           "rights": "official-embed"
-        }
+        },
+        "mediaGallery": [
+          {
+            "url": "https://images.ctfassets.net/4cd45et68cgf/1Kl0LFcWOM7VviRotnnxP3/b3639eb7817b82fce14641f30ee484b1/Netflix_newsdesk_eoy.png?w=2000",
+            "source": "https://about.netflix.com/en/news/find-the-holiday-thing-you-didnt-know-was-a-holiday-thing",
+            "alt": "Netflix šventinės kampanijos oficialus vizualas",
+            "credit": "Netflix / About Netflix.",
+            "rights": "source-attributed"
+          }
+        ]
       },
       {
         "slug": "adobe-isjungti-generatyvini-ai",
@@ -182,10 +223,36 @@
           {
             "url": "https://community.adobe.com/announcements-710/you-can-now-turn-generative-ai-features-on-or-off-1660537",
             "label": "Adobe bendruomenė - instrukcija"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=Z1XzXg8Zka4",
+            "label": "Terry Lee White - praktinė demonstracija"
           }
         ],
         "factCheck": "verified",
-        "visualException": "Oficialus ekrano vaizdas pasiekiamas Adobe straipsnyje; atskiros perpublikavimo teisės nepatvirtintos."
+        "mediaGallery": [
+          {
+            "url": "https://blog.adobe.com/en/publish/2026/12/16/media_1237fea1e79590fed1dfa31dc7eb86e2d3ac0e617.png?format=png&optimize=medium&width=750",
+            "source": "https://blog.adobe.com/en/publish/2026/12/16/expanding-choice-control-transparency-over-generative-ai-across-creative-cloud",
+            "alt": "Adobe generatyvinio AI įjungimo ir išjungimo nustatymas",
+            "credit": "Adobe oficialaus pranešimo ekrano vaizdas.",
+            "rights": "source-attributed"
+          },
+          {
+            "url": "https://blog.adobe.com/en/publish/2026/12/16/media_17a51a58a287db0110552ad40cfee635fa816ff9c.png?format=png&optimize=medium&width=750",
+            "source": "https://blog.adobe.com/en/publish/2026/12/16/expanding-choice-control-transparency-over-generative-ai-across-creative-cloud",
+            "alt": "Generatyvinio AI nustatymas programos Preferences lange",
+            "credit": "Adobe oficialaus pranešimo ekrano vaizdas.",
+            "rights": "source-attributed"
+          }
+        ],
+        "video": {
+          "platform": "youtube",
+          "id": "Z1XzXg8Zka4",
+          "url": "https://www.youtube.com/watch?v=Z1XzXg8Zka4",
+          "title": "Terry Lee White - kaip išjungti generatyvinį AI Photoshop ir Lightroom",
+          "rights": "official-embed"
+        }
       },
       {
         "slug": "litai-ai-gamykla",
@@ -203,10 +270,31 @@
           {
             "url": "https://www.vu.lt/visos-naujienos/vilniaus-universitetas-pradeda-igyvendinti-projekta-lit-ai-pasirasyta-dirbtinio-intelekto-gamyklos-finansavimo-sutartis",
             "label": "VU - finansavimo sutartis ir Tomas Laurinavičiaus nuotraukos"
+          },
+          {
+            "url": "https://www.vu.lt/naujienos/ziniasklaidai",
+            "label": "VU - vaizdinės medžiagos naudojimo sąlygos"
+          },
+          {
+            "url": "https://www.eurohpc-ju.europa.eu/lithuania_en",
+            "label": "EuroHPC - LitAI infrastruktūra"
           }
         ],
         "factCheck": "verified",
-        "visualException": "Originalios sutarties pasirašymo nuotraukos pateiktos VU publikacijoje; perpublikavimo leidimas nepatvirtintas."
+        "image": {
+          "url": "https://www.vu.lt/_next/image?q=75&url=https%3A%2F%2Fnewshub.vu.lt%2Fuploads%2F55711899720_bb977984f9_k_ffef15390a.jpg&w=3840",
+          "source": "https://www.vu.lt/visos-naujienos/vilniaus-universitetas-pradeda-igyvendinti-projekta-lit-ai-pasirasyta-dirbtinio-intelekto-gamyklos-finansavimo-sutartis",
+          "alt": "2026 m. gruodžio 16 d. LitAI finansavimo sutarties pasirašymas",
+          "credit": "Tomas Laurinavičius / Vilniaus universitetas (VU). Nekeista. Naudojimas nekomercinėje interneto žiniasklaidoje pagal VU sąlygas.",
+          "rights": "cleared"
+        },
+        "video": {
+          "platform": "youtube",
+          "id": "4Wu3BVLWqP8",
+          "url": "https://www.youtube.com/watch?v=4Wu3BVLWqP8",
+          "title": "EuroHPC JU - AI gamyklų veiklos modelis (2025 m.; ne LitAI pasirašymo įrašas)",
+          "rights": "official-embed"
+        }
       },
       {
         "slug": "nissan-skyline-mechanine",
@@ -240,6 +328,14 @@
           {
             "url": "https://www.pistonheads.com/news/ph-japanesecars/nissan-skyline-returns-with-v6-rear-drive-manual/52020",
             "label": "PistonHeads"
+          },
+          {
+            "url": "https://global.nissannews.com/en/pages/terms-of-use",
+            "label": "Nissan - redakcinio naudojimo sąlygos"
+          },
+          {
+            "url": "https://global.nissannews.com/en/releases/release-2e38177634616927c10fc1c1160a2654?amp%3Borigin=channel-d86001b90c951c68cb6cc402d703baca&gallery=release-2e38177634616927c10fc1c1160a2654&viewallTab=photos",
+            "label": "Nissan - visa premjeros fotografijų galerija"
           }
         ],
         "factCheck": "verified",
@@ -257,6 +353,29 @@
             "url": "https://www.youtube.com/watch?v=kmO6WyOkgHw",
             "title": "Carwow – Nissan is coming for BMW",
             "rights": "official-embed"
+          },
+          {
+            "platform": "youtube",
+            "id": "7hUyn_Xtd_E",
+            "url": "https://www.youtube.com/watch?v=7hUyn_Xtd_E",
+            "title": "Nissan - naujojo Skyline dizainas ir vairavimo charakteris",
+            "rights": "official-embed"
+          }
+        ],
+        "mediaGallery": [
+          {
+            "url": "https://wieck-nissanao-production.s3.us-west-1.amazonaws.com/releaseInlineImages/b7000f9d90276b935bc535126e296b73b4ff8187",
+            "source": "https://global.nissannews.com/en/releases/the-gt-spirit-lives-on_nissan-unveils-the-new-skyline",
+            "alt": "Naujasis Nissan Skyline - 2026 m. gruodžio 14 d. pristatymo fotografija",
+            "credit": "Nissan Motor Co., Ltd. / Global Newsroom. Redakcinis šaltinio vaizdas.",
+            "rights": "source-attributed"
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Nissan_Skyline_GT-R_BNR34_with_Body_Rebuild_Package_(front_three-quarter_view)_at_Osaka_Auto_Messe_2026.jpg/1280px-Nissan_Skyline_GT-R_BNR34_with_Body_Rebuild_Package_(front_three-quarter_view)_at_Osaka_Auto_Messe_2026.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:Nissan_Skyline_GT-R_BNR34_with_Body_Rebuild_Package_(front_three-quarter_view)_at_Osaka_Auto_Messe_2026.jpg",
+            "alt": "Skyl​​ine R34 GT-R restauruotas modelis, Osaka Auto Messe 2026 (istorinis kontekstas)",
+            "credit": "Aos.1905 / Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Nekeista.",
+            "rights": "cleared"
           }
         ]
       },
@@ -319,6 +438,16 @@
         "inlineImageAfter": 1,
         "inlineVideos": [
           {
+            "after": 1,
+            "video": {
+              "platform": "youtube",
+              "id": "2m2CyFNqMd8",
+              "url": "https://www.youtube.com/watch?v=2m2CyFNqMd8",
+              "title": "Volvo Car Poland - 1994 m. BTCC lenktynių archyvas",
+              "rights": "official-embed"
+            }
+          },
+          {
             "after": 3,
             "video": {
               "platform": "youtube",
@@ -327,6 +456,39 @@
               "title": "Doug DeMuro – 1995 Volvo 850 T-5R",
               "rights": "official-embed"
             }
+          }
+        ],
+        "mediaGallery": [
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Jan_Lammers_-_Volvo_850_Estate_leads_team_mate_Rickard_Rydell_at_the_BTCC_races%2C_Brands_Hatch_April_17_1994_(32668886446).jpg/1280px-Jan_Lammers_-_Volvo_850_Estate_leads_team_mate_Rickard_Rydell_at_the_BTCC_races%2C_Brands_Hatch_April_17_1994_(32668886446).jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:Jan_Lammers_-_Volvo_850_Estate_leads_team_mate_Rickard_Rydell_at_the_BTCC_races%2C_Brands_Hatch_April_17_1994_(32668886446).jpg",
+            "alt": "Jan Lammers ir Rickard Rydell su Volvo 850 Estate, Brands Hatch, 1994 m. balandžio 17 d.",
+            "credit": "Martin Lee / Wikimedia Commons, CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0/). Nekeista.",
+            "rights": "cleared"
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Jan_Lammers_-_Volvo_850_Estate_turns_into_Clark_Curve_at_the_BTCC_races%2C_Brands_Hatch_April_17_1994_(32709295845).jpg/1280px-Jan_Lammers_-_Volvo_850_Estate_turns_into_Clark_Curve_at_the_BTCC_races%2C_Brands_Hatch_April_17_1994_(32709295845).jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:Jan_Lammers_-_Volvo_850_Estate_turns_into_Clark_Curve_at_the_BTCC_races%2C_Brands_Hatch_April_17_1994_(32709295845).jpg",
+            "alt": "Jan Lammers vairuoja Volvo 850 Estate 1994 m. BTCC lenktynėse",
+            "credit": "Martin Lee / Wikimedia Commons, CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0/). Nekeista.",
+            "rights": "cleared"
+          },
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Volvo_850_Estate_1994_BTCC_Race_Car_1_(54131122302).jpg/1280px-Volvo_850_Estate_1994_BTCC_Race_Car_1_(54131122302).jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:Volvo_850_Estate_1994_BTCC_Race_Car_1_(54131122302).jpg",
+            "alt": "1994 m. Volvo 850 Estate BTCC lenktyninis automobilis, fotografuotas 2024 m.",
+            "credit": "Tony Hisgett / Wikimedia Commons, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/). Nekeista.",
+            "rights": "cleared"
+          }
+        ],
+        "galleryAfter": 1,
+        "socialEmbeds": [
+          {
+            "platform": "instagram",
+            "id": "Dg8II9AEhkH",
+            "url": "https://www.instagram.com/p/Dg8II9AEhkH/",
+            "title": "Curb Feeler - neoficiali 2028 m. Volvo T5-R koncepto karuselė (skaitmeninės vizualizacijos, ne gamintojo prototipas)",
+            "after": 4
           }
         ]
       },
@@ -355,10 +517,20 @@
           {
             "url": "https://investors.generalmills.com/press-releases/press-release-details/2026/General-Mills-Reports-Fiscal-2027-Second-quarter-Results-and-Reaffirms-Full-year-Outlook/",
             "label": "General Mills - ketvirčio rezultatai"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=8n-SXxRIrm8",
+            "label": "OpenAI - praktinis AI pirkimo agento pavyzdys"
           }
         ],
         "factCheck": "verified",
-        "visualException": "Oficialus webcast ir prezentacija pateikti šaltinyje; atskiros teisės kopijuoti vizualus nepatvirtintos."
+        "video": {
+          "platform": "youtube",
+          "id": "8n-SXxRIrm8",
+          "url": "https://www.youtube.com/watch?v=8n-SXxRIrm8",
+          "title": "OpenAI - AI apsipirkimo agento demonstracija (fiktyvios parduotuvės pavyzdys, ne General Mills produktas)",
+          "rights": "official-embed"
+        }
       }
     ]
   },
