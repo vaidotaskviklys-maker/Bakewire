@@ -1,5 +1,368 @@
 [
   {
+    "number": 11,
+    "date": "2026-12-21",
+    "title": "Du filmai, milijardas dolerių. Ir automobiliai, kurių žmonės vis dar nori.",
+    "intro": "KFC abiejose kino stovyklų pusėse, „Nike“ sėkmė GTA pasaulyje, kompiuterį valdantis AI, neįprastos Kalėdos ir du labai skirtingi būdai atgaivinti automobilių kultūros ikonas. Šviežios istorijos iš gruodžio 14–20 d.",
+    "description": "BAKEWIRE Nr. 11: Dunesday, KFC, Nike ir GTA VI, Skydive, Netflix, Adobe, LitAI, Nissan Skyline, Volvo T5-R ir AI pirkimo agentai.",
+    "status": "approved",
+    "approvedBy": "Vaidotas Kviklys",
+    "approvedOn": "2026-12-21",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/1995_Volvo_850_T5-R_Estate_%288949139210%29.jpg/1280px-1995_Volvo_850_T5-R_Estate_%288949139210%29.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:1995_Volvo_850_T5-R_Estate_(8949139210).jpg",
+      "alt": "1995 m. geltonas Volvo 850 T-5R universalas",
+      "credit": "Archyvinė nuotrauka: Niels de Wit, 2011 m. / Wikimedia Commons, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/). Nekeista.",
+      "rights": "cleared"
+    },
+    "stories": [
+      {
+        "slug": "dunesday-kfc",
+        "title": "„Dunesday“. Du filmai, milijardas dolerių ir viena vištiena.",
+        "summary": "KFC įsitraukė į dviejų kino franšizių dvikovą, paversdama filmo pasaulį realiu produktu.",
+        "category": "Marketingas",
+        "bonus": false,
+        "paragraphs": [
+          "Gruodžio 18–20 d. kino teatruose susitiko „Avengers: Doomsday“ ir „Dune: Part Three“. Pirminiais gruodžio 20 d. įverčiais, kuriuos skelbė „Reuters“, pirmasis filmas pasaulyje surinko 975 mln., antrasis - 181 mln. JAV dolerių. Kartu - 1,156 mlrd. JAV dolerių. Šiaurės Amerikoje užfiksuotas rekordinis kino teatrų savaitgalis.",
+          "Vienas prekės ženklas iš anksto pasiruošė abiem stovykloms. Lapkričio pradžioje KFC paskelbė „Doom“ meniu, o lapkričio 30 d. JAV rinkai pristatė dvyliktąjį prieskonį, įkvėptą Arakio pasaulio. Filmo gerbėjas galėjo juo pagardinti vištieną ir bulvytes. Los Andžele restoraną trumpam užvaldė milžiniškas smėlio kirminas.",
+          "Smart move buvo čia: „Dune“ siužete prieskonis yra vertingiausia medžiaga, o KFC prekės ženklo istorijoje - vienuolikos prieskonių receptas. Partnerystė jungia du auditorijai jau pažįstamus dalykus. Dar vienas signalas: gruodžio 14 d. „Disney+“ paskelbė bendradarbiavimą su „TikTok“ - į savo programėlę įsileis atrinktą gerbėjų kuriamą trumpą turinį, pradedant „Avengers“."
+        ],
+        "take": "Kai popkultūros įvykį gali paversti tuo, ką klientas fiziškai nusiperka, reklama įgauna papildomą paskirtį. KFC parduoda dalyvavimą filmo pasaulyje. Bet kino bilietų rekordas savaime neįrodo, kad partnerystė atsipirko: tam reikėtų papildomų pardavimų, maržos ir partnerystės kainos.",
+        "sources": [
+          {
+            "url": "https://www.reuters.com/lifestyle/dunesday-movie-battle-sets-hollywood-record-2026-12-20/",
+            "label": "Reuters - kino teatrų rezultatai"
+          },
+          {
+            "url": "https://www.prnewswire.com/news-releases/kfc-adds-a-12th-spice-inspired-by-the-legendary-spice-of-arrakis-for-the-first-time-in-partnership-with-dune-part-three-302952681.html",
+            "label": "KFC × Dune - oficialios nuotraukos ir 30 s klipas"
+          },
+          {
+            "url": "https://global.kfc.com/press-releases/kfc-brings-the-doom-new-marvel-inspired-menu-lands-ahead-of-marvel-studios-avengers-doomsday",
+            "label": "KFC × Marvel - kampanija"
+          },
+          {
+            "url": "https://press.disneyplus.com/news/tiktok-on-disney-plus-launches",
+            "label": "Disney+ × TikTok - pristatymas"
+          }
+        ],
+        "factCheck": "verified",
+        "video": {
+          "platform": "youtube",
+          "id": "ff6ZvCfHJrM",
+          "url": "https://www.youtube.com/watch?v=ff6ZvCfHJrM",
+          "title": "KFC UKI – KFC & Doctor Doom",
+          "rights": "official-embed"
+        },
+        "extraVideos": [
+          {
+            "platform": "youtube",
+            "id": "W5I6_5tb9YI",
+            "url": "https://www.youtube.com/watch?v=W5I6_5tb9YI",
+            "title": "PapiEats – realaus KFC × Dune meniu apžvalga",
+            "rights": "official-embed"
+          }
+        ]
+      },
+      {
+        "slug": "nike-gta-vice-city",
+        "title": "„Nike“ pardavimai krito. O GTA fanai išpirko beveik 100 tūkst. porų.",
+        "summary": "Kultūrinis įvykis padėjo „Nike“ suteikti naują prasmę senam produktui.",
+        "category": "Marketingas",
+        "bonus": false,
+        "paragraphs": [
+          "Gruodžio 17 d. „Nike“ paskelbė ketvirčio rezultatus: pajamos siekė 11 mlrd. JAV dolerių ir buvo 11 % mažesnės nei prieš metus. Tačiau vadovas Elliottas Hillas konferencijoje išskyrė vieną neįprastai sėkmingą epizodą.",
+          "„Grand Theft Auto VI“ premjeros išvakarėse „Miami Heat“, „Nike“ ir Traviso Scotto „Cactus Jack“ pasiūlė „Vice City“ aprangą. Marškinėliai išpirkti dar nepasibaigus rungtynėms. Kitą dieną Majamio gyventojams pasiūlytos specialios „Air Force 1“ versijos, vėliau pasiūlymas išplėstas į kitas rinkas. Pasak Hillo, per savaitę parduota beveik 100 tūkst. porų.",
+          "Įdomu tai, kad „Nike“ neprireikė išrasti naujo sportbačio. Jis tapo atributu, kuriuo gali parodyti, jog esi tos pačios kultūros dalis. Tačiau tai vieno produkto ir konkretaus momento sėkmė, ne visos įmonės atsigavimas."
+        ],
+        "take": "Jei turi atpažįstamą produktą, kartais stipresnė inovacija yra nauja priežastis jį norėti, o ne nauja specifikacija. Kultūrinę partnerystę vertink pagal papildomus pardavimus, ne vien pagal išparduotą ribotą tiražą.",
+        "sources": [
+          {
+            "url": "https://investors.nikeinc.com/investors/news-events-and-reports/investor-news/investor-news-details/2026/NIKE-Inc--Reports-Fiscal-2027-Second-Quarter-Results/default.aspx",
+            "label": "Nike - ketvirčio rezultatai"
+          },
+          {
+            "url": "https://www.modernretail.co/operations/nike-finds-a-win-in-grand-theft-auto-merch-even-as-it-reports-revenue-miss/",
+            "label": "Modern Retail - kampanijos pardavimai"
+          },
+          {
+            "url": "https://www.nike.com/launch/t/cj-gta-apparel-collection-thread-static-na",
+            "label": "Nike - kolekcijos vizualai"
+          }
+        ],
+        "factCheck": "verified",
+        "video": {
+          "platform": "youtube",
+          "id": "pLse9VCTwC0",
+          "url": "https://www.youtube.com/watch?v=pLse9VCTwC0",
+          "title": "Miami HEAT – A Night In Vice City",
+          "rights": "official-embed"
+        }
+      },
+      {
+        "slug": "skydive-ai-desktop",
+        "title": "Kompiuterį valdysi kalbėdamas. „OpenAI“ pristatė „Skydive“.",
+        "summary": "AI iš pokalbių lango persikelia į kompiuterio valdymą realiu laiku.",
+        "category": "AI",
+        "bonus": false,
+        "paragraphs": [
+          "Gruodžio 14 d. „OpenAI“ pristatė „Skydive“: gali balsu arba tekstu duoti užduotį, o AI spaudžia mygtukus, rašo ir naviguoja programose, kol stebi jo veiksmus. Gali įsiterpti ir pakeisti kryptį dar nebaigus užduoties. Gruodžio 18 d. paskelbta apie „Windows“ versiją.",
+          "Gamintojas teigia, kad naujas kompiuterio valdymas daugiau nei dešimt kartų spartesnis už ankstesnes „ChatGPT“ computer-use galimybes. Tai gamintojo palyginimas, ne garantija kiekvienai programai. Svetainės ir programų reakcijos laikas vis tiek riboja spartą. Pradinė „macOS“ prieiga EEE „Pro“ vartotojams netaikyta; „Business Premium“ buvo skelbiama globaliai.",
+          "Jei anksčiau turėjai išmokti, kurioje programoje ir kokia tvarka spausti mygtukus, dabar dalį to darbo gali deleguoti. O programų gamintojams kyla klausimas: už ką vartotojas mokės, jei jų sąsaja vis dažniau taps nematoma?"
+        ],
+        "take": "Rinkis vieną dažną, mažos rizikos procesą, kurį vis dar atlieki per kelias programas. Pamatuok ne tik AI darbo laiką, bet ir savo įsikišimų skaičių bei klaidų taisymo kainą. AI demonstracija dar nėra automatizuotas verslo procesas.",
+        "sources": [
+          {
+            "url": "https://openai.com/index/meet-skydive/",
+            "label": "OpenAI - demonstracija ir prieinamumas"
+          }
+        ],
+        "factCheck": "verified",
+        "video": {
+          "platform": "youtube",
+          "id": "suIHOhNhgao",
+          "url": "https://www.youtube.com/watch?v=suIHOhNhgao",
+          "title": "OpenAI – Skydive pristatymas",
+          "rights": "official-embed"
+        },
+        "extraVideos": [
+          {
+            "platform": "youtube",
+            "id": "OA4coY6IbQ4",
+            "url": "https://www.youtube.com/watch?v=OA4coY6IbQ4",
+            "title": "OpenAI – praktiniai Skydive pavyzdžiai",
+            "rights": "official-embed"
+          }
+        ]
+      },
+      {
+        "slug": "netflix-kaledos-narcos",
+        "title": "„Netflix“ siūlo Kalėdoms žiūrėti „Narcos“. Nes ten yra sniego.",
+        "summary": "Šventinė reklama, paremta tuo, ką žmonės iš tiesų žiūri.",
+        "category": "Marketingas",
+        "bonus": false,
+        "paragraphs": [
+          "Gruodžio 15 d. „Netflix“ pristatė kampaniją su Kieranu Culkinu. Aktorius išradingai įrodinėja, kad „Narcos“ ar „Baby Reindeer“ irgi galima laikyti kalėdiniais serialais. „Narcos“ - nes ten yra sniego. „Baby Reindeer“ - nes pavadinime yra elnias.",
+          "Už bajerio slypi duomenys: „Netflix“ teigimu, daugiau nei 60 % narių pernai žiūrėjo bent vieną šventinį filmą, bet didžioji dalis gruodžio peržiūrų tenka ne šventiniam turiniui. JAV ir JK platforma sukūrė specialų daugiau kaip 70 netradicinių šventinių pasirinkimų katalogą.",
+          "Užuot bandžiusi perauklėti auditoriją, „Netflix“ suteikė jos jau egzistuojančiam elgesiui naują, linksmesnį kontekstą. Ir reklamą susiejo su pačiu produkto katalogu."
+        ],
+        "take": "Prieš kurdamas sezoninę kampaniją pasižiūrėk, ko klientai iš tiesų ieško tuo laikotarpiu. Gal šventinis kontekstas padėtų parduoti esamą produktą, kurio niekada nebūtum įtraukęs į šventinę kolekciją.",
+        "sources": [
+          {
+            "url": "https://about.netflix.com/en/news/find-the-holiday-thing-you-didnt-know-was-a-holiday-thing",
+            "label": "Netflix - kampanija, nuotraukos ir duomenys"
+          }
+        ],
+        "factCheck": "verified",
+        "video": {
+          "platform": "youtube",
+          "id": "6Tq4VVhGiP8",
+          "url": "https://www.youtube.com/watch?v=6Tq4VVhGiP8",
+          "title": "Netflix – Find The Holiday Thing You Didn’t Know Was A Holiday Thing",
+          "rights": "official-embed"
+        }
+      },
+      {
+        "slug": "adobe-isjungti-generatyvini-ai",
+        "title": "„Adobe“ nauja funkcija - išjungti AI.",
+        "summary": "Kūrybos profesionalams suteikiama daugiau kontrolės dėl generatyvinio AI naudojimo.",
+        "category": "Technologijos",
+        "bonus": false,
+        "paragraphs": [
+          "Gruodžio 16 d. „Adobe“ pristatė nustatymą, leidžiantį „Photoshop“ ir „Lightroom“ išjungti generatyvinio AI įrankius. Funkcijos pagal nutylėjimą lieka įjungtos, o tradicinės ir negeneratyvinės AI funkcijos toliau veikia. Nustatymas nepašalina jau įrašytų AI metaduomenų ir neveikia trečiųjų šalių įskiepių.",
+          "Vienam dizaineriui generatyvinis užpildymas sutaupo valandą. Fotožurnalistui ta pati funkcija gali sukelti problemą, nes jo darbas turi dokumentuoti realybę. „Adobe“ teigia, kad generatyvinis užpildymas yra tarp penkių dažniausiai naudojamų „Photoshop“ funkcijų. Vadinasi, klausimas nėra vien AI šalininkai prieš priešininkus.",
+          "Šiuo atveju produkto vertę didina ne nauja generavimo galimybė, o teisė pasirinkti, kada jos nereikia."
+        ],
+        "take": "Įmonėse, kuriose skirtingi klientai turi skirtingas taisykles dėl AI, naudinga nustatyti atskirus darbo režimus. Tuomet kūrybinis įrankis leidžia dirbti greitai net ir tada, kai konkrečiam projektui generatyvinis AI draudžiamas.",
+        "sources": [
+          {
+            "url": "https://blog.adobe.com/en/publish/2026/12/16/expanding-choice-control-transparency-over-generative-ai-across-creative-cloud",
+            "label": "Adobe - tikras nustatymų ekrano vaizdas ir paaiškinimas"
+          },
+          {
+            "url": "https://community.adobe.com/announcements-710/you-can-now-turn-generative-ai-features-on-or-off-1660537",
+            "label": "Adobe bendruomenė - instrukcija"
+          }
+        ],
+        "factCheck": "verified",
+        "visualException": "Oficialus ekrano vaizdas pasiekiamas Adobe straipsnyje; atskiros perpublikavimo teisės nepatvirtintos."
+      },
+      {
+        "slug": "litai-ai-gamykla",
+        "title": "Lietuva stato AI gamyklą. Ką iš tiesų joje gamins?",
+        "summary": "130 mln. eurų projektas gali sumažinti įėjimo į AI kūrimo rinką barjerus.",
+        "category": "Technologijos",
+        "bonus": false,
+        "paragraphs": [
+          "Gruodžio 16 d. Vilniaus universitetas, Ekonomikos ir inovacijų ministerija bei Inovacijų agentūra pasirašė „LitAI“ finansavimo sutartį. Projekto vertė - apie 130 mln. eurų, iš kurių beveik 65 mln. skiria valstybė, likusią dalį - ES.",
+          "Tai dar ne veikianti gamykla. Planuojamas AI skaičiavimams pritaikytas superkompiuteris, saugių duomenų aplinka ir ekspertų konsultacijos mokslui, startuoliams, verslui bei viešajam sektoriui. Viena iš numatytų krypčių - pramonės automatizavimas.",
+          "Skaičiavimo galia nepadarys įmonės konkurencingos savaime. Didesnė galimybė atsiranda tada, kai be didelės pradinės investicijos galima patikrinti, ar idėja apskritai veikia ir ar kas nors už ją mokėtų."
+        ],
+        "take": "Jei esi Lietuvos verslas, verta stebėti ne tik infrastruktūros biudžetą, o konkrečias prieigos sąlygas: kokius duomenis gali saugiai pateikti, kiek kainuoja bandymas ir kiek trunka kelias nuo piloto iki veikiančio sprendimo.",
+        "sources": [
+          {
+            "url": "https://www.vu.lt/visos-naujienos/vilniaus-universitetas-pradeda-igyvendinti-projekta-lit-ai-pasirasyta-dirbtinio-intelekto-gamyklos-finansavimo-sutartis",
+            "label": "VU - finansavimo sutartis ir Tomas Laurinavičiaus nuotraukos"
+          }
+        ],
+        "factCheck": "verified",
+        "visualException": "Originalios sutarties pasirašymo nuotraukos pateiktos VU publikacijoje; perpublikavimo leidimas nepatvirtintas."
+      },
+      {
+        "slug": "nissan-skyline-mechanine",
+        "title": "„Nissan“ išdrįso pagaminti automobilį tiems, kurie mėgsta vairuoti.",
+        "summary": "3 litrų V6, mechaninė dėžė ir galiniai varantieji ratai - priešinga kryptis industrijos efektyvumo lenktynėms.",
+        "category": "Technologijos",
+        "bonus": false,
+        "paragraphs": [
+          "Kol vieni automobilių gamintojai aiškina, kaip ateityje automobilis vairuos už tave, „Nissan“ gruodžio 14 d. pristatė naujos kartos „Skyline“. Benzininis V6 su dviem turbinomis, galiniai varantieji ratai, šešių pavarų mechaninė dėžė kaip alternatyva automatinei ir dizaino užuominos į R34. Gamintojas teigia automobilį sukūręs per 26 mėnesius.",
+          "„Carwow“ naująjį modelį gretina su BMW - jų pristatymas per savaitę sulaukė daugiau kaip 3,3 mln. peržiūrų. Joelis Federis iš „The Drive“ džiaugiasi klasikine sportinio sedano formule. Thomas Hundalas iš „The Autopian“ išskiria beveik išnykusį mechaninės pavarų dėžės ir galinių varančiųjų ratų sedanų segmentą, nors kritikuoja lietimui jautrius valdiklius. Mattas Birdas iš „PistonHeads“ vertina tai, kad ikoninis modelis netapo dar vienu krosoveriu.",
+          "Tai naujo automobilio pristatymo, ne vairavimo testo įspūdžiai. Kaina ir išsamūs parametrai dar nepaskelbti, prekybos pradžia Japonijoje planuojama 2027 m. pavasarį."
+        ],
+        "take": "Mechaninė laikrodžio konstrukcija nėra tikslesnė už kvarcinę, vinilinė plokštelė nėra patogesnė už „Spotify“, o mechaninė dėžė nebūtinai greitesnė už automatinę. Visais trimis atvejais žmogus gauna emociją, ritualą ir dalyvavimą procese. Tai, ką viena kategorija laiko neefektyvumu, kitai gali tapti premium produkto savybe.",
+        "sources": [
+          {
+            "url": "https://global.nissannews.com/en/releases/the-gt-spirit-lives-on_nissan-unveils-the-new-skyline",
+            "label": "Nissan - oficialus pristatymas ir nuotraukų galerija"
+          },
+          {
+            "url": "https://www.topgear.com/car-news/first-look/twin-turbo-v6-six-speed-manual-rear-drive-welcome-new-nissan-skyline",
+            "label": "Top Gear"
+          },
+          {
+            "url": "https://autos.yahoo.com/new-vehicles-and-reviews/articles/nissan-skyline-manual-rwd-r34-080000122.html",
+            "label": "The Drive"
+          },
+          {
+            "url": "https://www.theautopian.com/the-new-nissan-skyline-is-a-stick-shift-twin-turbo-sports-sedan-thats-coming-to-america-as-an-infiniti/",
+            "label": "The Autopian"
+          },
+          {
+            "url": "https://www.pistonheads.com/news/ph-japanesecars/nissan-skyline-returns-with-v6-rear-drive-manual/52020",
+            "label": "PistonHeads"
+          }
+        ],
+        "factCheck": "verified",
+        "video": {
+          "platform": "youtube",
+          "id": "vtDeYr6GT7o",
+          "url": "https://www.youtube.com/watch?v=vtDeYr6GT7o",
+          "title": "Nissan – oficiali Skyline premjera",
+          "rights": "official-embed"
+        },
+        "extraVideos": [
+          {
+            "platform": "youtube",
+            "id": "kmO6WyOkgHw",
+            "url": "https://www.youtube.com/watch?v=kmO6WyOkgHw",
+            "title": "Carwow – Nissan is coming for BMW",
+            "rights": "official-embed"
+          }
+        ]
+      },
+      {
+        "slug": "volvo-t5r-youngtimer",
+        "title": "Kai šeimyninis „Volvo“ tampa kultiniu automobiliu.",
+        "summary": "Nuo 1994 m. lenktynių universalo iki naujos T5-R vizijos, kurios gerbėjai prašo paties gamintojo.",
+        "category": "Marketingas",
+        "bonus": false,
+        "paragraphs": [
+          "Automobiliai, kurių plakatus vaikystėje kabinome ant sienų, išgyvena antrą gyvenimą. BMW E30 M3, „Audi RS2 Avant“, „Mercedes-Benz 190E Evo II“, „Lancia Delta Integrale“. Ir, žinoma, geltonasis „Volvo 850 T-5R“. Aplink 80-ųjų ir 90-ųjų automobilius susiformavo ištisa subkultūra: klubai, suvažiavimai, parodos, restauravimo verslai ir aukcionai. JAV vyksta „RADwood“ renginių ciklas, kurį 2022 m. perėmė „Hagerty“. Gruodžio 7 d. bendrovė skelbė, kad apie 29 % kolekcinių automobilių ieškančių žmonių gimė po 1980-ųjų.",
+          "O prie ko čia „Volvo“? 1994 m. švedai į Didžiosios Britanijos žiedinių lenktynių čempionatą išleido du „850“ universalus. Šeimyninius automobilius su didžiule bagažine. Į lenktynių trasą. Rimtai.",
+          "Tais pačiais metais Ženevoje pristatytas „850 T-5R“: 240 AG, penkių cilindrų turbininis variklis, 17 colių „Titan“ ratlankiai ir kreminė geltona spalva. Iš pradžių planuota 2 500 vienetų serija. Geltonieji buvo išpirkti per kelias savaites. Blemba, koks positioningas: saugus šeimyninis automobilis su visiškai netikėtu charakteriu.",
+          "Rugsėjį Dougas DeMuro pristatė 1995 m. geltonąjį „T-5R“, kurį įvardija kaip vieną vaikystės svajonių automobilių. Daugiau kaip 680 tūkst. peržiūrų. Tiesa, automobilis buvo parduodamas per jo paties aukcionų platformą.",
+          "Gruodžio 14 d. nepriklausomas kūrėjas „Curb Feeler“ publikavo 2028 m. „Volvo T5-R“ viziją: penki cilindrai, viena turbina, šešios mechaninės pavaros ir keturi varantieji ratai. Geltonasis kėbulas primena originalą. „Cars & Bids“ laidos dalyviai kreipėsi į patį gamintoją, vienas dalyvis teigė tokį automobilį pirktų. Klipas patikros metu turėjo apie 4,2 tūkst. reakcijų. Svarbu - tai ne oficialus „Volvo“ projektas, o neoficiali vizualizacija."
+        ],
+        "take": "Prekės ženklo kapitalas kaupiasi žmonių prisiminimuose, bendruomenėse ir net jų vaikystės svajonėse. „Volvo“ šiandien turi potencialią auditoriją, kuri prieš tris dešimtmečius svajojo apie geltoną universalą, bet dar neturėjo nei vairuotojo pažymėjimo, nei pinigų jam nusipirkti. Šiandien tie žmonės turi abu. Ir dar savo šeimas. Entuziazmas - proga patikrinti paklausą, ne gamybos garantija.",
+        "sources": [
+          {
+            "url": "https://www.radwood.com/about-us",
+            "label": "RADwood - automobilių kultūra"
+          },
+          {
+            "url": "https://investor.hagerty.com/news-releases/news-release-details/2027-hagerty-bull-market-list-goes-y2k-modern-enthusiasts-define",
+            "label": "Hagerty - kolekcininkų kaita"
+          },
+          {
+            "url": "https://www.nordicr.com/about-us/",
+            "label": "NordicR - Volvo R entuziastų klubas"
+          },
+          {
+            "url": "https://www.volvocars.com/uk/media/press-releases/C963112025864769/",
+            "label": "Volvo - 850 istorija ir archyvo nuotraukos"
+          },
+          {
+            "url": "https://www.instagram.com/p/Dg8II9AEhkH/?img_index=3",
+            "label": "Curb Feeler - originali neoficialaus koncepto galerija"
+          },
+          {
+            "url": "https://www.facebook.com/reel/2478206336336385",
+            "label": "Cars & Bids - reakcija į konceptą"
+          },
+          {
+            "url": "https://www.dsf.my/2026/12/this-volvo-t5-r-concept-is-ai-generated-or-real/",
+            "label": "DSF - koncepto kilmė"
+          },
+          {
+            "url": "https://creativecommons.org/licenses/by/2.0/",
+            "label": "Archyvinės nuotraukos licencija"
+          }
+        ],
+        "factCheck": "verified",
+        "image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/1995_Volvo_850_T5-R_Estate_%288949139210%29.jpg/1280px-1995_Volvo_850_T5-R_Estate_%288949139210%29.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:1995_Volvo_850_T5-R_Estate_(8949139210).jpg",
+          "alt": "1995 m. geltonas Volvo 850 T-5R universalas",
+          "credit": "Archyvinė nuotrauka: Niels de Wit, 2011 m. / Wikimedia Commons, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/). Nekeista.",
+          "rights": "cleared"
+        },
+        "inlineImageAfter": 1,
+        "inlineVideos": [
+          {
+            "after": 3,
+            "video": {
+              "platform": "youtube",
+              "id": "n7Fs0fQFLMU",
+              "url": "https://www.youtube.com/watch?v=n7Fs0fQFLMU",
+              "title": "Doug DeMuro – 1995 Volvo 850 T-5R",
+              "rights": "official-embed"
+            }
+          }
+        ]
+      },
+      {
+        "slug": "general-mills-ai-pirkejas",
+        "title": "BONUS. O jeigu tavo klientas į parduotuvę atsiųstų AI?",
+        "summary": "„General Mills“ pertvarko komercijos organizaciją. Ką AI pirkimo agentai gali pakeisti marketinge?",
+        "category": "Verslas",
+        "bonus": true,
+        "paragraphs": [
+          "Gruodžio 17 d. „General Mills“ ketvirčio konferencijoje paaiškino lapkritį paskelbtą organizacinį pokytį: vienoje komercijos organizacijoje jungiami marketingas, pardavimai, pajamų valdymas, e. prekyba ir vartotojų tyrimai. Įmonės ketvirčio grynieji pardavimai siekė 4,7 mlrd. dolerių, 4 % mažiau nei pernai. Pertvarka nėra vien AI rezultatas - tai platesnė verslo transformacija.",
+          "Įsivaizduok, kad pirkėjas AI pasako: surask pusryčių dribsnių be konkretaus alergeno, su mažiau cukraus, pristatymu rytoj ir ne brangiau nei penki eurai. Agentas gali išfiltruoti produktus dar prieš žmogui pamatant reklaminį skydelį. Jis negali patikimai rekomenduoti to, ko produkto duomenyse nėra.",
+          "Tačiau būtų klaida nuspręsti, kad prekės ženklas nuo šiol nesvarbus. Žmogus vis tiek nusako, ko nori ir kuo pasitiki; gali paprašyti konkretaus prekės ženklo, atšaukti pasirinkimą arba ignoruoti agento siūlymą. Agentas iš esmės pakeičia tai, kuriame pirkimo etape prekės ženklas patenka į svarstomų variantų sąrašą.",
+          "Marketingas, e. prekyba, klientų tyrimai ir pardavimai ilgai galėjo veikti kaip atskiros komandos. Jei AI agentas vienu metu lygina produkto savybes, kainą, prieinamumą ir pristatymą, šie duomenys turi sutapti. Gerai aprašytas produktas su netiksliu likučiu ar neprieinama pristatymo paslauga nepateks į realiai įvykdomą užsakymą."
+        ],
+        "take": "Pasirink tris savo produktus ir atlik eksperimentą: paieškos arba pirkimo agentui pateik penkis realius klientų klausimus, neforsuodamas savo prekės ženklo pavadinimo. Ar produktas randamas? Ar teisingai nurodyta kaina, sudėtis, garantija, prieinamumas? Ar AI gali pagrįsti pasirinkimą? Iš čia gausi ne abstrakčią AI strategiją, o konkretų marketingo, produkto duomenų ir pardavimų užduočių sąrašą.",
+        "sources": [
+          {
+            "url": "https://investors.generalmills.com/events-and-presentations/event-details/2026/General-Mills-Second-quarter-Fiscal-2027-Earnings/default.aspx",
+            "label": "General Mills - rezultatų webcast ir prezentacija"
+          },
+          {
+            "url": "https://s29.q4cdn.com/993087495/files/content_files/General-Mills-F27-Q2-Earnings-Transcript.pdf",
+            "label": "General Mills - konferencijos transkripcija"
+          },
+          {
+            "url": "https://investors.generalmills.com/press-releases/press-release-details/2026/General-Mills-Reports-Fiscal-2027-Second-quarter-Results-and-Reaffirms-Full-year-Outlook/",
+            "label": "General Mills - ketvirčio rezultatai"
+          }
+        ],
+        "factCheck": "verified",
+        "visualException": "Oficialus webcast ir prezentacija pateikti šaltinyje; atskiros teisės kopijuoti vizualus nepatvirtintos."
+      }
+    ]
+  },
+  {
     "number": 10,
     "date": "2026-12-16",
     "title": "Europa, turime problemą. Ir ji jau nebe kiniškų automobilių kaina.",
